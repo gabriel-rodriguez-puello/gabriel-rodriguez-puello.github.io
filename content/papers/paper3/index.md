@@ -1,14 +1,21 @@
 ---
 title: "Local Economic Shocks and Entrepreneurship Dynamics"
-date: 2026-11-18
+date: 2027-01-01
 tags: ["labor economics","entrepreneurship","economic shocks","applied microeconomics"]
 author: ["Gabriel Rodríguez-Puello","Orsa Kekezi"]
 category: "published"
-description: "Forthcoming, Journal of Economic Behavior and Organization. SOFI Working Papers in Labour Economics 13/2025. Joint with Orsa Kekezi."
-summary: "Forthcoming, ***Journal of Economic Behavior and Organization***. Joint with Orsa Kekezi (Swedish Institute for Social Research, SOFI)."
+description: "Published in the Journal of Economic Behavior and Organization, 253, 107848. 2027. Joint with Orsa Kekezi."
+summary: "Published in ***Journal of Economic Behavior and Organization***, 253, 107848. 2027. Joint with Orsa Kekezi (Swedish Institute for Social Research, SOFI)."
 editPost:
-    URL: "/paper3.pdf"
-    Text: "Download PDF"
+    URL: "https://doi.org/10.1016/j.jebo.2026.107848"
+    Text: "Journal of Economic Behavior and Organization, 2027"
+---
+
+##### Download
+
++ [Published paper (open access)](https://doi.org/10.1016/j.jebo.2026.107848)
++ [Working paper version](/paper3.pdf) (SOFI Working Papers in Labour Economics 13/2025)
+
 ---
 
 ##### Abstract
