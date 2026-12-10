@@ -51,6 +51,10 @@ params:
   comments: false
   math: true
 
+  # Affiliation line under the site name at the top of every page, closed by a
+  # rule. Rendered by layouts/partials/header.html; remove it to drop the strip.
+  affiliation: "Jönköping University · Jönköping International Business School"
+
   # Contact block shown at the bottom of every page, below a rule. Rendered by
   # layouts/partials/footer.html, so edit the wording here, not in the template.
   # Any line left blank is skipped.

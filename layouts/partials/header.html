@@ -155,4 +155,9 @@
             {{- end }}
         </ul>
     </nav>
+    {{- /* Affiliation strip under the nav, closed by a rule. Text comes from
+           params.affiliation in config.yml; leave it unset to drop the strip. */}}
+    {{- with site.Params.affiliation }}
+    <div class="header-affiliation">{{ . | markdownify }}</div>
+    {{- end }}
 </header>

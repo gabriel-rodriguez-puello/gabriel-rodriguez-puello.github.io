@@ -12,6 +12,23 @@
     display: block;
 }
 
+/* Affiliation line under the nav bar. It keeps the bar's background so the
+   two read as one block, and its bottom border is the rule that closes the
+   header. Padding matches .logo's inline margin so the text starts under the
+   site name. */
+.header-affiliation {
+    padding: 0 var(--gap) 12px;
+    margin-top: -10px;
+    font-size: var(--entrysize);
+    color: var(--secondary);
+    background: var(--code-bg);
+    border-bottom: 1px solid var(--tertiary);
+}
+
+.header-affiliation p {
+    margin: 0;
+}
+
 .logo,
 #menu {
     display: flex;
