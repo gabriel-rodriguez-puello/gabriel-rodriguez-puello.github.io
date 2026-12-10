@@ -1,5 +1,21 @@
 {{- if not (.Param "hideFooter") }}
 <footer class="footer">
+    {{- with site.Params.contact }}
+    <div class="footer-contact">
+        <p>
+            {{- with .name }}<strong>{{ . }}</strong>{{- end }}
+            {{- with .title }}{{ if $.Site.Params.contact.name }}{{ print " · " }}{{ end }}{{ . }}{{- end }}
+        </p>
+        {{- with .address }}
+        <p>{{ . }}</p>
+        {{- end }}
+        {{- with .email }}
+        <p><a href="mailto:{{ . }}">{{ . }}</a></p>
+        {{- end }}
+    </div>
+    {{- end }}
+
+    <div class="footer-credits">
     {{- if not site.Params.footer.hideCopyright }}
     {{- if site.Copyright }}
     <span>{{ site.Copyright | markdownify }}</span>
@@ -18,6 +34,7 @@
         <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">hugo</a>, <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">papermod</a>, &amp;
         <a href="https://github.com/pmichaillat/hugo-website/" rel="noopener" target="_blank">hugo-website</a>.
     </span>
+    </div>
 </footer>
 {{- end }}
 

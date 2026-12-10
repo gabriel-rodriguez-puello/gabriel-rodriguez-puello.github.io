@@ -4,7 +4,9 @@
     --nav-width: 1024px;
     --main-width: 720px;
     --header-height: 44px;
-    --footer-height: 70px;
+    /* Rendered height of the footer with the contact block; main's min-height
+       subtracts it so short pages still push the footer to the bottom. */
+    --footer-height: 150px;
     --radius: 8px;
     --theme: rgb(255, 255, 255);
     --entry: rgb(255, 255, 255);

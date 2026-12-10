@@ -51,6 +51,15 @@ params:
   comments: false
   math: true
 
+  # Contact block shown at the bottom of every page, below a rule. Rendered by
+  # layouts/partials/footer.html, so edit the wording here, not in the template.
+  # Any line left blank is skipped.
+  contact:
+    name: "Gabriel Rodríguez-Puello"
+    title: "PhD Candidate in Economics"
+    address: "Jönköping International Business School, Gjuterigatan 5, Box 1026, 551 11 Jönköping, Sweden"
+    email: "gabriel.rodriguez@ju.se"
+
   # Social icons — must be at top level, not inside profileMode
   socialIcons:
     # Both entries use name "Email" because svg.html picks the icon off the

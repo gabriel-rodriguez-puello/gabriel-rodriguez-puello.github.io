@@ -6,10 +6,43 @@
 
 .footer {
     margin: auto;
-    padding: calc((var(--footer-height) - var(--gap)) / 2) var(--gap);
     text-align: center;
     line-height: 20px;
     background: var(--code-bg);
+}
+
+/* Fixed padding instead of PaperMod's calc on --footer-height: the contact
+   block makes the footer far taller than that formula assumes, and the value
+   now describes the rendered height (main's min-height subtracts it) rather
+   than twice the padding. The element selector raises specificity so this
+   also beats the theme's mobile rule in zmedia.css, which is concatenated
+   after this file and would otherwise restore the calc below 768px. */
+footer.footer {
+    padding: 16px var(--gap) 20px;
+}
+
+/* Contact block at the bottom of every page. The rule above it is drawn on
+   this block rather than on the footer itself, so it lines up with the
+   content column instead of running the full width of the grey band. */
+.footer-contact {
+    max-width: calc(var(--main-width) + var(--gap) * 2);
+    margin: 0 auto;
+    padding: 4px 0 14px;
+    border-top: 1px solid var(--tertiary);
+    line-height: 1.6;
+}
+
+.footer-contact p {
+    margin: 0;
+}
+
+.footer-contact strong {
+    color: var(--primary);
+    font-weight: var(--semibold);
+}
+
+.footer-contact a {
+    color: var(--secondary);
 }
 
 .footer span {
