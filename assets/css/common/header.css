@@ -12,16 +12,37 @@
     display: block;
 }
 
-/* Affiliation line under the nav bar. It keeps the bar's background so the
-   two read as one block, and its bottom border is the rule that closes the
-   header. Padding matches .logo's inline margin so the text starts under the
-   site name. */
+/* Affiliation line in the nav bar, with the rule that closes the header as
+   its bottom border. It is a flex item of .nav: the DOM order is name,
+   affiliation, menu, which is how a phone should read it once the bar wraps,
+   and the order values below move it under the menu from 768px up. The
+   inline padding matches .logo's margin so the text starts under the name. */
 .header-affiliation {
+    flex-basis: 100%;
     padding: 0 var(--gap) 12px;
     margin-top: -10px;
+    line-height: 1.4;
     font-size: var(--entrysize);
     color: var(--secondary);
-    background: var(--code-bg);
+}
+
+@media screen and (min-width: 769px) {
+    .logo {
+        order: 1;
+    }
+
+    #menu {
+        order: 2;
+    }
+
+    .header-affiliation {
+        order: 3;
+    }
+}
+
+/* The rule belongs to the bar as a whole, so it is drawn on .nav rather than
+   on the affiliation line, which no longer always comes last. */
+.nav {
     border-bottom: 1px solid var(--tertiary);
 }
 

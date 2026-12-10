@@ -121,6 +121,14 @@
                 {{- end }}
             </div>
         </div>
+        {{- /* Affiliation strip under the name, closed by a rule. Text comes from
+               params.affiliation in config.yml; leave it unset to drop the strip.
+               It sits inside .nav and after .logo so that when the bar wraps on a
+               phone it follows the name directly; CSS order puts it below the
+               menu on wider screens. */}}
+        {{- with site.Params.affiliation }}
+        <div class="header-affiliation">{{ . | markdownify }}</div>
+        {{- end }}
         {{- $currentPage := . }}
         <ul id="menu">
             {{- range site.Menus.main }}
@@ -155,9 +163,4 @@
             {{- end }}
         </ul>
     </nav>
-    {{- /* Affiliation strip under the nav, closed by a rule. Text comes from
-           params.affiliation in config.yml; leave it unset to drop the strip. */}}
-    {{- with site.Params.affiliation }}
-    <div class="header-affiliation">{{ . | markdownify }}</div>
-    {{- end }}
 </header>
