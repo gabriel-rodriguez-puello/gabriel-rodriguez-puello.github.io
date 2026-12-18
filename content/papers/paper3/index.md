@@ -33,3 +33,20 @@ This paper examines how local economic shocks affect entrepreneurship, consideri
 ##### Authors
 
 Gabriel Rodríguez-Puello (Jönköping International Business School) and Orsa Kekezi (Swedish Institute for Social Research, SOFI)
+
+---
+
+##### Citation
+
+Rodríguez-Puello, Gabriel, and Orsa Kekezi. 2027. "Local Economic Shocks and Entrepreneurship Dynamics." *Journal of Economic Behavior and Organization* 253: 107848.
+
+```latex
+@article{rodriguez2027local,
+  author  = {Rodr\'iguez-Puello, Gabriel and Kekezi, Orsa},
+  year    = {2027},
+  title   = {Local Economic Shocks and Entrepreneurship Dynamics},
+  journal = {Journal of Economic Behavior \& Organization},
+  volume  = {253},
+  pages   = {107848},
+  doi     = {10.1016/j.jebo.2026.107848}}
+```
