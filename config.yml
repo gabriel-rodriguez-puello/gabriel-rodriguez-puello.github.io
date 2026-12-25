@@ -28,7 +28,7 @@ menu:
       weight: 4
 
 params:
-  description: "Gabriel Rodríguez-Puello, PhD candidate in Economics at Jönköping International Business School. Labor economics, economics of crime, and development economics. On the 2026–27 job market."
+  description: "Gabriel Rodríguez-Puello, PhD candidate in Economics at Jönköping International Business School. Applied microeconomist working on labor economics, the economics of crime, and development economics."
   author: Gabriel Rodríguez-Puello
   DateFormat: "January 2006"
   defaultTheme: light
@@ -119,15 +119,14 @@ params:
     imageUrl: "picture.png"
     imageWidth: 300
     imageHeight: 400
+    # Kept in the same order as the top menu: Research, Teaching, CV.
     buttons:
-      - name: JMP
-        url: /papers/paper1/
-      - name: CV
-        url: /cv.pdf
       - name: Research
         url: /papers/
       - name: Teaching
         url: /teaching/
+      - name: CV
+        url: /cv.pdf
 
   assets:
     disableScrollBarStyle: true
