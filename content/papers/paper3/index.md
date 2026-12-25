@@ -11,12 +11,9 @@ editPost:
     Text: "Journal of Economic Behavior and Organization, 2027"
 listing:
   coauthors: "Orsa Kekezi"
-  status: "*Journal of Economic Behavior and Organization*, 253, 107848, 2027"
+  status: "***Journal of Economic Behavior and Organization***, 253, 107848, 2027"
   url: "https://doi.org/10.1016/j.jebo.2026.107848"
-  also: "Also available as SOFI Working Papers in Labour Economics 13/2025."
-  links:
-    - name: "PDF"
-      url: "paper3.pdf"
+  also: "Previous version also available as [SOFI Working Papers in Labour Economics 13/2025](https://swopec.hhs.se/sofile/abs/sofile2025_013.htm)."
   abstract: >-
     This paper examines how local economic shocks affect entrepreneurship, considering both the entry into entrepreneurship and the survival and performance of existing firms. Exploiting Sweden's 2004 mining boom as an exogenous shock, we use administrative data (2000–2015) and difference-in-differences estimates comparing individuals within 80 km of a mine to those 80–150 km away. The boom increased entrepreneurial entry but not the number of new firms, as many entrants were hybrid entrepreneurs reallocating effort to existing ventures. Incumbents gained through higher capital income, while treated firms expanded employment and wage costs without improving operating profits.
 ---

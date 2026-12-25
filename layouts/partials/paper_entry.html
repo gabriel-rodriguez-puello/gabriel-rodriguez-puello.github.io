@@ -6,9 +6,10 @@
      "listing" front matter; the markdown body is left in place as the archive
      of the old paper page and is not used.
 
-     A link whose url is neither absolute nor site-rooted is treated as the
-     name of a file in the paper's own bundle, resolved through .Resources so
-     that Hugo publishes it. */}}
+     The only link is on the title: an absolute url goes off-site, while a
+     bare filename is treated as a file in the paper's own bundle and resolved
+     through .Resources so that Hugo publishes it. A paper with no url is
+     listed as plain text. */}}
 
 {{- $page := . }}
 {{- $l := .Params.listing }}
@@ -43,20 +44,11 @@
   <p class="paper-also">{{ . | markdownify }}</p>
   {{- end }}
 
+  {{- with $l.abstract }}
   <p class="paper-actions">
-    {{- with $l.abstract }}
     <button type="button" class="paper-toggle" aria-expanded="false" aria-controls="{{ $id }}">Abstract</button>
-    {{- end }}
-    {{- range $l.links }}
-      {{- $url := .url }}
-      {{- if not (or (hasPrefix $url "http") (hasPrefix $url "/")) }}
-        {{- with $page.Resources.GetMatch $url }}{{ $url = .RelPermalink }}{{ end }}
-      {{- end }}
-      {{- if $url }}
-    <a class="paper-link" href="{{ $url }}"{{ if hasPrefix $url "http" }} target="_blank" rel="noopener"{{ end }}>{{ .name }}</a>
-      {{- end }}
-    {{- end }}
   </p>
+  {{- end }}
 
   {{- with $l.abstract }}
   {{/* Starts hidden and is opened by the button. Without JavaScript the

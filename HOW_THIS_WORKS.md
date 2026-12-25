@@ -89,9 +89,6 @@ listing:
   status: "*Labour Economics*, 100, 102879, 2026"
   url: "https://doi.org/..."                  # the title links here
   also: "Also available as ..."               # optional extra line
-  links:
-    - name: "PDF"
-      url: "paper2.pdf"    # a file in this paper's folder, or /something.pdf
   abstract: >-
     One long line. This is what the Abstract button opens.
 ```

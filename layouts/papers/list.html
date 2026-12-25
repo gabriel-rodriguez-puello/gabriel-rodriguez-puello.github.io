@@ -1,10 +1,9 @@
 {{- define "main" }}
 
+{{/* The description is kept in the front matter for the meta tag, but it says
+     nothing the heading and the page itself do not already say. */}}
 <header class="page-header">
   <h1>{{ .Title }}</h1>
-  {{- if .Description }}
-  <div class="post-description">{{ .Description | markdownify }}</div>
-  {{- end }}
 </header>
 
 {{- $pages := .RegularPages }}

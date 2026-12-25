@@ -100,7 +100,7 @@ params:
     enabled: true
     title: Gabriel Rodríguez-Puello
     subtitle: |
-      PhD Candidate in Economics · [Jönköping International Business School (JIBS)](https://ju.se/en/research/economics.html) · Centre for Entrepreneurship and Spatial Economics (CEnSE)
+      PhD Candidate in Economics · [Jönköping International Business School (JIBS)](https://ju.se/en/research/economics.html)<br>Centre for Entrepreneurship and Spatial Economics (CEnSE)
     # Rendered right below the subtitle on desktop, but moved below the social
     # icons and the JMP/CV/Research/Teaching buttons on mobile, so a phone
     # visitor reaches the four key links without scrolling past the bio.
