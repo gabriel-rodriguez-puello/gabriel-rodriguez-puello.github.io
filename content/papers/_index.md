@@ -24,6 +24,6 @@ workInProgress:
     coauthors: "Carlo Caporali, Benjamin Jara, and Ariel Arcos"
   - title: "Class Background and Career Progression Among University Graduates"
     coauthors: "Paul Nystedt"
-  - title: "Misperceived Norms and Forest Conservation"
+  - title: "(Mis)Perceived Social Norms: Masculinity and Pro-Environmental Behavior"
     coauthors: "Anna Nordén, Jana Schuetz, Ana Vignolo, and Mimmi Gustafsson"
 ---
