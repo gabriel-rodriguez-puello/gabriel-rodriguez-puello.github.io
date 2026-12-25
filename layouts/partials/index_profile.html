@@ -5,7 +5,11 @@
     {{/* LEFT: text */}}
     <div class="profile-text" style="flex:1; min-width:0;">
       <h1 style="margin-bottom:0.4rem;">{{ .title | default site.Title | markdownify }}</h1>
-      <span class="profile-subtitle">{{ .subtitle | markdownify }}</span>
+      {{/* The affiliation line sits under the photo on desktop (see the right
+           column). On mobile the photo stacks last, which would bury it at the
+           foot of the page, so this copy is shown there instead and hidden on
+           desktop. Exactly one of the two is ever visible. */}}
+      <span class="profile-subtitle profile-subtitle--inline">{{ .subtitle | markdownify }}</span>
       {{/* Separate from .subtitle so mobile can reorder the bio below the buttons. */}}
       {{- with .bio }}
       <div class="profile-bio">{{ . | markdownify }}</div>
@@ -49,6 +53,9 @@
         <img draggable="false" src="{{ .imageUrl | absURL }}" alt="{{ .imageTitle | default "profile image" }}"
           style="width:100%; height:auto; border-radius:8px; object-fit:cover; object-position:top center; display:block;" />
       {{- end }}
+      {{- with .subtitle }}
+      <span class="profile-subtitle profile-subtitle--caption">{{ . | markdownify }}</span>
+      {{- end }}
     </div>
     {{- end }}
 
@@ -60,6 +67,19 @@
   .main:has(.profile) {
     max-width: calc(920px + var(--gap) * 2);
   }
+
+  /* Desktop: the affiliation reads as a caption under the photo, so the copy
+     in the text column is hidden. The mobile block below flips this. */
+  .profile-subtitle--inline { display: none; }
+  .profile-subtitle--caption {
+    display: block;
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    text-align: center;
+    color: var(--secondary);
+  }
+  .profile-subtitle--caption p { margin: 0; }
 
   /* Mobile: stack vertically, and reorder so the first screen shows the name,
      the job market status and the four buttons. Without this the full bio sits
@@ -76,6 +96,11 @@
     }
     .social-icons { justify-content: center !important; }
     .buttons { justify-content: center !important; }
+
+    /* The photo stacks last on a phone, so show the affiliation back up in the
+       text column under the name and drop the caption copy. */
+    .profile-subtitle--inline { display: block; }
+    .profile-subtitle--caption { display: none; }
 
     .profile-text {
       display: flex;

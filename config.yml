@@ -66,16 +66,10 @@ params:
 
   # Social icons — must be at top level, not inside profileMode
   socialIcons:
-    # Both entries use name "Email" because svg.html picks the icon off the
-    # name; "title" is what the tooltip shows, so it distinguishes the two.
+    # svg.html picks the icon off the name; "title" is what the tooltip shows.
     - name: Email
       title: University Email
       url: mailto:gabriel.rodriguez@ju.se
-    - name: Email
-      title: Personal Email
-      url: mailto:grodriguezpuello@gmail.com
-    - name: Phone
-      url: tel:+46703344869
     - name: Google Scholar
       url: https://scholar.google.com/citations?user=PYcgp5MAAAAJ
     - name: ORCID
@@ -99,18 +93,20 @@ params:
     enabled: true
     title: Gabriel Rodríguez-Puello
     subtitle: |
-      PhD Candidate in Economics · [Jönköping International Business School (JIBS)](https://ju.se/en/research/economics.html) · **On the 2026–27 job market**
+      PhD Candidate in Economics · [Jönköping International Business School (JIBS)](https://ju.se/en/research/economics.html)
     # Rendered right below the subtitle on desktop, but moved below the social
     # icons and the JMP/CV/Research/Teaching buttons on mobile, so a phone
     # visitor reaches the four key links without scrolling past the bio.
     bio: |
       &nbsp;
 
-      I am an applied microeconomist studying how economic shocks and changes in economic opportunities affect labor markets, crime, and entrepreneurship, with applications in Europe and Latin America. My job market paper uses Swedish administrative data and a mining boom to show that improved labor market opportunities reduced property crime among young men but increased substance-related offenses. My work combines causal inference methods, including difference-in-differences, event studies, instrumental variables, and causal forests, with large administrative datasets.
+      I am an applied microeconomist studying how local economic shocks and changes in economic opportunity shape labor markets, crime, and entrepreneurship, using quasi-experimental methods and administrative data from Europe and Latin America.
 
       &nbsp;
 
-      **Research fields:** Labor Economics · Economics of Crime · Development Economics
+      **Primary field:** Labor Economics
+
+      **Secondary fields:** Economics of Crime · Development Economics
     recentSection: |
       ---
 
