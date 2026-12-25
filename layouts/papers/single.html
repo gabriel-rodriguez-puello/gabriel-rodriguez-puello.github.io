@@ -1,0 +1,41 @@
+{{- define "main" }}
+
+{{/* Only the pre-PhD list reaches this template: every other paper is built
+     with render:link and has no page. Entries come from the "groups" front
+     matter and use the same markup as the research list, so both pages read
+     the same. A page without groups falls back to its markdown body. */}}
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+
+{{- with .Params.groups }}
+{{- range $group := . }}
+<h2 class="paper-section">{{ $group.heading }}</h2>
+  {{- range $item := $group.items }}
+<article class="paper-item">
+  <h3 class="paper-title">
+    {{- with $item.url -}}
+      <a href="{{ . }}" target="_blank" rel="noopener">{{ $item.title }}</a>
+    {{- else -}}
+      {{ $item.title }}
+    {{- end -}}
+  </h3>
+  {{- with $item.coauthors }}
+  <p class="paper-coauthors">With {{ . }}</p>
+  {{- end }}
+  {{- with $item.status }}
+  <p class="paper-status">{{ . | markdownify }}</p>
+  {{- end }}
+  {{- with $item.also }}
+  <p class="paper-also">{{ . | markdownify }}</p>
+  {{- end }}
+</article>
+  {{- end }}
+{{- end }}
+<p class="paper-more"><a href="{{ "papers/" | relURL }}">&larr; Back to research</a></p>
+{{- else }}
+<div class="post-content">{{ .Content }}</div>
+{{- end }}
+
+{{- end }}
