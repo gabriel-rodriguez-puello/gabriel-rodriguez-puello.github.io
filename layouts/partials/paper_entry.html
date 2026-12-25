@@ -1,0 +1,66 @@
+{{/* One entry in the research list.
+
+     No per-paper page is rendered any more (see the build options cascaded
+     from content/papers/_index.md), so every link here points either off-site
+     or straight at a PDF. Everything the entry shows comes from the page's
+     "listing" front matter; the markdown body is left in place as the archive
+     of the old paper page and is not used.
+
+     A link whose url is neither absolute nor site-rooted is treated as the
+     name of a file in the paper's own bundle, resolved through .Resources so
+     that Hugo publishes it. */}}
+
+{{- $page := . }}
+{{- $l := .Params.listing }}
+{{- $id := printf "abstract-%s" (path.Base .File.Dir) }}
+
+{{- $titleURL := "" }}
+{{- with $l.url }}
+  {{- $titleURL = . }}
+  {{- if not (or (hasPrefix . "http") (hasPrefix . "/")) }}
+    {{- with $page.Resources.GetMatch . }}{{ $titleURL = .RelPermalink }}{{ end }}
+  {{- end }}
+{{- end }}
+
+<article class="paper-item">
+  <h3 class="paper-title">
+    {{- if $titleURL -}}
+      <a href="{{ $titleURL }}"{{ if hasPrefix $titleURL "http" }} target="_blank" rel="noopener"{{ end }}>{{ $page.Title }}</a>
+    {{- else -}}
+      {{ $page.Title }}
+    {{- end -}}
+  </h3>
+
+  {{- with $l.coauthors }}
+  <p class="paper-coauthors">With {{ . }}</p>
+  {{- end }}
+
+  {{- with $l.status }}
+  <p class="paper-status">{{ . | markdownify }}</p>
+  {{- end }}
+
+  {{- with $l.also }}
+  <p class="paper-also">{{ . | markdownify }}</p>
+  {{- end }}
+
+  <p class="paper-actions">
+    {{- with $l.abstract }}
+    <button type="button" class="paper-toggle" aria-expanded="false" aria-controls="{{ $id }}">Abstract</button>
+    {{- end }}
+    {{- range $l.links }}
+      {{- $url := .url }}
+      {{- if not (or (hasPrefix $url "http") (hasPrefix $url "/")) }}
+        {{- with $page.Resources.GetMatch $url }}{{ $url = .RelPermalink }}{{ end }}
+      {{- end }}
+      {{- if $url }}
+    <a class="paper-link" href="{{ $url }}"{{ if hasPrefix $url "http" }} target="_blank" rel="noopener"{{ end }}>{{ .name }}</a>
+      {{- end }}
+    {{- end }}
+  </p>
+
+  {{- with $l.abstract }}
+  {{/* Starts hidden and is opened by the button. Without JavaScript the
+       button does nothing, so the panel is revealed instead. */}}
+  <div class="paper-abstract" id="{{ $id }}" hidden>{{ . | markdownify }}</div>
+  {{- end }}
+</article>

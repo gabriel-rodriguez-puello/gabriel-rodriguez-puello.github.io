@@ -12,6 +12,13 @@ pagination:
 taxonomies:
   tag: tags
 
+# Tag pages listed the individual paper pages, which are no longer rendered,
+# so every link on them was dead. The tags stay in the papers' front matter
+# as metadata; only the generated tag pages are switched off.
+disableKinds:
+  - taxonomy
+  - term
+
 menu:
   main:
     - name: Home

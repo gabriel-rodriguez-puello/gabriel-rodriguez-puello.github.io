@@ -2,6 +2,11 @@
 title: "Pre-PhD Publications"
 date: 2020-01-01
 hideMeta: true
+# Overrides the section cascade: this list keeps a page of its own, linked
+# from the Publications section of the research page.
+build:
+  render: always
+  list: always
 tags: ["development economics","regional economics","labor economics","well-being","Chile","Colombia"]
 author: ["Gabriel Rodríguez-Puello"]
 category: "other"

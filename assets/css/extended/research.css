@@ -1,0 +1,99 @@
+/* Research page: a compact list of papers, one block per paper, with the
+   abstract folded behind a button. Replaces the old card-per-paper layout,
+   which gave each entry a full-width box and its own page. */
+
+.paper-section {
+  margin: 2.2rem 0 0.9rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.3rem;
+}
+
+.paper-item {
+  margin-bottom: 1.6rem;
+}
+
+.paper-title {
+  margin: 0 0 0.15rem;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.paper-title a {
+  box-shadow: 0 1px 0 var(--border);
+}
+
+.paper-title a:hover {
+  box-shadow: 0 1px 0 var(--primary);
+}
+
+.paper-coauthors,
+.paper-status,
+.paper-also {
+  margin: 0.1rem 0;
+  font-size: 0.92rem;
+  color: var(--secondary);
+  line-height: 1.5;
+}
+
+.paper-status {
+  color: var(--primary);
+}
+
+.paper-also {
+  font-size: 0.86rem;
+}
+
+.paper-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.45rem 0 0;
+}
+
+/* The abstract button and the PDF links are the same control to the reader,
+   so they are styled as one set of chips rather than button vs. link. */
+.paper-toggle,
+.paper-link {
+  padding: 0.12rem 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--code-bg);
+  color: var(--secondary);
+  font: inherit;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.paper-toggle:hover,
+.paper-link:hover {
+  color: var(--primary);
+  border-color: var(--secondary);
+  box-shadow: none;
+}
+
+.paper-toggle[aria-expanded="true"] {
+  color: var(--primary);
+  border-color: var(--secondary);
+}
+
+.paper-abstract {
+  margin-top: 0.6rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--border);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.paper-abstract p {
+  margin: 0;
+}
+
+.paper-more {
+  margin: 0.9rem 0 0;
+  font-size: 0.92rem;
+}

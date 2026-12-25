@@ -64,7 +64,7 @@ This controls everything on the **homepage**:
 - Research fields
 - The **Recent** news section (publications, conferences)
 - The social icons (Email, Google Scholar, ORCID, LinkedIn, GitHub)
-- The buttons (Job Market Paper, CV, Papers, Courses)
+- The buttons (Research, Teaching, CV)
 - Your profile photo
 
 **To update the news section**, find this part in config.yml:
@@ -77,17 +77,36 @@ This controls everything on the **homepage**:
 ```
 Just edit the text directly.
 
-### `content/papers/paperX/index.md` — Each Paper Page
-Each paper has its own folder. Inside is one `index.md` file with:
-- `title` — paper title
-- `summary` — shown in the papers list (journal, coauthors)
-- `category` — controls which section it appears in:
-  - `"jmp"` → Job Market Paper
-  - `"working"` → Working Papers
-  - `"published"` → Published & Forthcoming
-  - `"other"` → Other Publications
-- `editPost.URL` — link to journal page (DOI)
-- The abstract, figure, and citation in the body
+### `content/papers/paperX/index.md` — One Paper
+Each paper has its own folder, but **papers no longer get their own page**.
+Everything shows on the single Research page, so what matters is the `listing`
+block in the front matter:
+
+```yaml
+category: "published"      # which section it appears in
+listing:
+  coauthors: "Jonna Rickardsson"              # printed as "With ..."
+  status: "*Labour Economics*, 100, 102879, 2026"
+  url: "https://doi.org/..."                  # the title links here
+  also: "Also available as ..."               # optional extra line
+  links:
+    - name: "PDF"
+      url: "paper2.pdf"    # a file in this paper's folder, or /something.pdf
+  abstract: >-
+    One long line. This is what the Abstract button opens.
+```
+
+`category` controls the section:
+- `"published"` → Publications
+- `"working"` → Working Papers (the JMP sits at the top, newest first)
+- `"other"` → the separate Pre-PhD Publications page
+
+Work in Progress is **not** a paper folder; it is the `workInProgress` list in
+`content/papers/_index.md`.
+
+The markdown **body** below the front matter (abstract, figure, citation) is
+left over from when each paper had a page. It is kept as an archive and is not
+shown anywhere. Edit the `listing.abstract` field, not the body.
 
 **To add a new paper**: copy an existing paper folder, rename it (e.g. `paper10`), and edit the `index.md`.
 

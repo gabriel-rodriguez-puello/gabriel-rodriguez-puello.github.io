@@ -9,76 +9,62 @@
 
 {{- $pages := .RegularPages }}
 
-{{- $sections1 := slice
-  (dict "key" "jmp"       "label" "Job Market Paper")
-  (dict "key" "published" "label" "Published &amp; Forthcoming")
-  (dict "key" "working"   "label" "Working Papers")
-}}
+{{/* Publications, newest first. The job market paper sits at the top of the
+     working papers below rather than in a section of its own. */}}
+{{- with where $pages "Params.category" "published" }}
+<h2 class="paper-section">Publications</h2>
+{{- range .ByDate.Reverse }}
+  {{- partial "paper_entry.html" . }}
+{{- end }}
+{{- end }}
 
-{{- $sections2 := slice
-  (dict "key" "other" "label" "Other Publications")
-}}
-
-{{- range $sections1 }}
-  {{- $key := .key }}
-  {{- $label := .label }}
-  {{- $group := where $pages "Params.category" $key }}
-  {{- if $group }}
-  <h2 style="margin-top:2rem; margin-bottom:0.5rem; border-bottom: 1px solid var(--border); padding-bottom:0.3rem;">
-    {{ $label | safeHTML }}
-  </h2>
-  {{- range $group.ByDate.Reverse }}
-  <article class="post-entry">
-    <header class="entry-header">
-      <h2>{{ .Title }}</h2>
-    </header>
-    {{- if (ne (.Param "hideSummary") true) }}
-    <div class="entry-content">
-      <p>{{ .Summary | markdownify }}{{ if .Truncated }}...{{ end }}</p>
-    </div>
-    {{- end }}
-    <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
-  </article>
-  {{- end }}
+{{/* The pre-PhD list is long and is kept on its own page; "other" is still a
+     rendered page, unlike the papers above. */}}
+{{- with where $pages "Params.category" "other" }}
+  {{- range . }}
+<p class="paper-more"><a href="{{ .RelPermalink }}">{{ .Title }} &rarr;</a></p>
   {{- end }}
 {{- end }}
 
-{{- if .Params.workInProgress }}
-<h2 style="margin-top:2rem; margin-bottom:0.5rem; border-bottom: 1px solid var(--border); padding-bottom:0.3rem;">
-  Work in Progress
-</h2>
-<ul style="list-style:none; padding:0; margin:0;">
-  {{- range .Params.workInProgress }}
-  <li style="margin-bottom:0.5rem;">
-    <strong>{{ .title }}</strong>
-    {{- if .coauthors }} <em>(with {{ .coauthors }})</em>{{ end }}
-  </li>
-  {{- end }}
-</ul>
+{{- with where $pages "Params.category" "working" }}
+<h2 class="paper-section">Working Papers</h2>
+{{- range .ByDate.Reverse }}
+  {{- partial "paper_entry.html" . }}
+{{- end }}
 {{- end }}
 
-{{- range $sections2 }}
-  {{- $key := .key }}
-  {{- $label := .label }}
-  {{- $group := where $pages "Params.category" $key }}
-  {{- if $group }}
-  <h2 style="margin-top:2rem; margin-bottom:0.5rem; border-bottom: 1px solid var(--border); padding-bottom:0.3rem;">
-    {{ $label | safeHTML }}
-  </h2>
-  {{- range $group.ByDate.Reverse }}
-  <article class="post-entry">
-    <header class="entry-header">
-      <h2>{{ .Title }}</h2>
-    </header>
-    {{- if (ne (.Param "hideSummary") true) }}
-    <div class="entry-content">
-      <p>{{ .Summary | markdownify }}{{ if .Truncated }}...{{ end }}</p>
-    </div>
-    {{- end }}
-    <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
-  </article>
+{{- with .Params.workInProgress }}
+<h2 class="paper-section">Work in Progress</h2>
+{{- range . }}
+<article class="paper-item">
+  <h3 class="paper-title">{{ .title }}</h3>
+  {{- with .coauthors }}
+  <p class="paper-coauthors">With {{ . }}</p>
   {{- end }}
-  {{- end }}
+</article>
 {{- end }}
+{{- end }}
+
+{{/* The button is inert without JavaScript, so fall back to open abstracts. */}}
+<noscript>
+  <style>
+    .paper-abstract[hidden] { display: block !important; }
+    .paper-toggle { display: none; }
+  </style>
+</noscript>
+
+<script>
+  // Each button sits directly before the panel it controls, keyed by
+  // aria-controls so the pairing survives any reordering of the list.
+  document.querySelectorAll('.paper-toggle').forEach(function (btn) {
+    var panel = document.getElementById(btn.getAttribute('aria-controls'));
+    if (!panel) return;
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!open));
+      panel.hidden = open;
+    });
+  });
+</script>
 
 {{- end }}
