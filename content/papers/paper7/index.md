@@ -1,5 +1,5 @@
 ---
-title: "Investment Freedom: Mining for (Critical) Raw Minerals in Developing Countries"
+title: "Investment Freedom: Mining for (Critical) Raw Materials in Developing Countries"
 date: 2026-06-12
 tags: ["development economics","natural resources","investment","mining","applied microeconomics"]
 author: ["Steven Poelhekke","Gabriel Rodríguez-Puello"]
