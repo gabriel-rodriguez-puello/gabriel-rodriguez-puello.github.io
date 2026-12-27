@@ -81,6 +81,15 @@
   }
   .profile-subtitle--caption p { margin: 0; }
 
+  /* The contact line ends in a mailto link whose only cue was the link colour,
+     which is easy to miss in a block of prose; underline it so it reads as a
+     clickable invitation. Scoped to mailto so the JIBS and CEnSE links in the
+     paragraph above keep the plain treatment. */
+  .profile-bio a[href^="mailto:"] {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
   /* The field lines and the icon row sat flush against each other, which read
      as one block; separate the identity text above from the links below. */
   .profile .social-icons { margin-top: 1.1rem; }
