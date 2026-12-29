@@ -79,16 +79,16 @@ disableAnchoredHeadings: false
 ## Thesis Supervision
 
 **2026**
-- Master thesis co-supervision (8 students), Jönköping University. Main examiner: Orsa Kekezi.
+- Master thesis co-supervision (8 students), Jönköping University. Main instructor: Orsa Kekezi.
 
 **2025**
-- Master thesis co-supervision (5 students), Jönköping University. Main examiner: Orsa Kekezi.
+- Master thesis co-supervision (5 students), Jönköping University. Main instructor: Orsa Kekezi.
 
 **2024**
-- Master thesis co-supervision (4 students), Jönköping University. Main examiner: Orsa Kekezi.
+- Master thesis co-supervision (4 students), Jönköping University. Main instructor: Orsa Kekezi.
 
 **2023**
-- Bachelor thesis co-supervision (8 students), Jönköping University. Main examiner: Orsa Kekezi.
+- Bachelor thesis co-supervision (8 students), Jönköping University. Main instructor: Orsa Kekezi.
 
 ---
 
