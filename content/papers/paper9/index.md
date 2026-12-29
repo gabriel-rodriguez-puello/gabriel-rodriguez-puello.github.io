@@ -69,6 +69,7 @@ groups:
       - title: "La Inversión Extranjera Directa y su Desempeño en Colombia, 1994–2014"
         coauthors: "Luis Miguel Bolivar and Daniel Forero"
         status: "***Revista Economía & Región***, 10(2), 241–278 (2016)"
+        url: "https://revistas.utb.edu.co/economiayregion/en/article/view/133"
   - heading: "Book Chapters"
     items:
       - title: "Propuesta de un índice multidimensional centrado en los aportes de la cultura al desarrollo y transformación de los territorios en Colombia"
