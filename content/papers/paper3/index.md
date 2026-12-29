@@ -11,7 +11,7 @@ editPost:
     Text: "Journal of Economic Behavior and Organization, 2027"
 listing:
   coauthors: "Orsa Kekezi"
-  status: "***Journal of Economic Behavior and Organization***, 253, 107848, 2027"
+  status: "***Journal of Economic Behavior and Organization***, 253, 107848 (2027)"
   url: "https://doi.org/10.1016/j.jebo.2026.107848"
   also: "Previous version also available as [SOFI Working Papers in Labour Economics 13/2025](https://swopec.hhs.se/sofile/abs/sofile2025_013.htm)."
   abstract: >-
