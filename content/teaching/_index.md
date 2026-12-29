@@ -10,42 +10,42 @@ disableAnchoredHeadings: false
 ## Master Level Courses
 
 **2026**
-- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main instructor: Paul Nystedt.
 
 **2025**
-- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main instructor: Paul Nystedt.
 
 **2024**
-- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main instructor: Paul Nystedt.
 
 **2023**
-- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main instructor: Paul Nystedt.
 
 **2022**
-- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main instructor: Paul Nystedt.
 
 ---
 
 ## Bachelor Level Courses
 
 **2026**
-- Intermediate Macroeconomics, Jönköping University (TA). Main examiner: Benjamin Larin.
-- Macroeconomic Principles, Jönköping University (TA). Main examiner: Benjamin Larin.
-- Econometrics 2, Jönköping University (TA). Main examiner: Pär Sjölander.
+- Intermediate Macroeconomics, Jönköping University (TA). Main instructor: Benjamin Larin.
+- Macroeconomic Principles, Jönköping University (TA). Main instructor: Benjamin Larin.
+- Econometrics 2, Jönköping University (TA). Main instructor: Pär Sjölander.
 
 **2025**
-- Intermediate Macroeconomics, Jönköping University (TA). Main examiner: Benjamin Larin.
-- Microeconomic Principles, Jönköping University (TA). Main examiner: Charlotta Melander.
-- Macroeconomic Principles, Jönköping University (TA). Main examiner: Benjamin Larin.
+- Intermediate Macroeconomics, Jönköping University (TA). Main instructor: Benjamin Larin.
+- Microeconomic Principles, Jönköping University (TA). Main instructor: Charlotta Melander.
+- Macroeconomic Principles, Jönköping University (TA). Main instructor: Benjamin Larin.
 
 **2024**
-- Microeconomic Principles, Jönköping University (TA). Main examiner: Charlotta Melander.
-- Macroeconomic Principles, Jönköping University (TA). Main examiner: Benjamin Larin.
+- Microeconomic Principles, Jönköping University (TA). Main instructor: Charlotta Melander.
+- Macroeconomic Principles, Jönköping University (TA). Main instructor: Benjamin Larin.
 
 **2023**
-- Intermediate Microeconomics, Jönköping University (TA). Main examiner: Andrea Schneider.
-- Economics for a Sustainable Society, Jönköping University (TA). Main examiner: Anna Nordén.
-- Macroeconomic Principles, Jönköping University (TA). Main examiner: Benjamin Larin.
+- Intermediate Microeconomics, Jönköping University (TA). Main instructor: Andrea Schneider.
+- Economics for a Sustainable Society, Jönköping University (TA). Main instructor: Anna Nordén.
+- Macroeconomic Principles, Jönköping University (TA). Main instructor: Benjamin Larin.
 
 **2022**
 - Economics and Ethics, Universidad Tecnológica de Bolívar (MI).
@@ -71,8 +71,8 @@ disableAnchoredHeadings: false
 - Macroeconomics II (×2), Universidad Católica del Norte (MI).
 
 **2017**
-- Macroeconomics I, Universidad Tecnológica de Bolívar (TA). Main examiner: Aarón Espinosa.
-- Macroeconomics II, Universidad Tecnológica de Bolívar (TA). Main examiner: Aarón Espinosa.
+- Macroeconomics I, Universidad Tecnológica de Bolívar (TA). Main instructor: Aarón Espinosa.
+- Macroeconomics II, Universidad Tecnológica de Bolívar (TA). Main instructor: Aarón Espinosa.
 
 ---
 
