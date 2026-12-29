@@ -10,19 +10,19 @@ disableAnchoredHeadings: false
 ## Master Level Courses
 
 **2026**
-- Applied Econometrics (Master), Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
 
 **2025**
-- Applied Econometrics (Master), Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
 
 **2024**
-- Applied Econometrics (Master), Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
 
 **2023**
-- Applied Econometrics (Master), Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
 
 **2022**
-- Applied Econometrics (Master), Jönköping University (TA). Main examiner: Paul Nystedt.
+- Applied Econometrics, Jönköping University (TA). Main examiner: Paul Nystedt.
 
 ---
 
