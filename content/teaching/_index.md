@@ -1,24 +1,21 @@
 ---
 title: "Teaching"
-description: "Teaching experience of Gabriel Rodríguez-Puello at Jönköping University and other institutions (2017–2026), spanning graduate and undergraduate courses in econometrics, macroeconomics, and microeconomics."
+description: "Teaching experience of Gabriel Rodríguez-Puello at Jönköping University and other institutions (2017–2026), spanning master and bachelor level courses in econometrics, macroeconomics, and microeconomics, thesis supervision, and certified pedagogical training."
 showToc: true
 disableAnchoredHeadings: false
 ---
 
 *MI = main instructor; TA = teaching assistant.*
 
-## Graduate Level Courses
+## Master Level Courses
 
 **2026**
-- Master thesis co-supervision (8 students), Jönköping University. Main examiner: Orsa Kekezi.
 - Applied Econometrics (Master), Jönköping University (TA). Main examiner: Paul Nystedt.
 
 **2025**
-- Master thesis co-supervision (5 students), Jönköping University. Main examiner: Orsa Kekezi.
 - Applied Econometrics (Master), Jönköping University (TA). Main examiner: Paul Nystedt.
 
 **2024**
-- Master thesis co-supervision (4 students), Jönköping University. Main examiner: Orsa Kekezi.
 - Applied Econometrics (Master), Jönköping University (TA). Main examiner: Paul Nystedt.
 
 **2023**
@@ -29,7 +26,7 @@ disableAnchoredHeadings: false
 
 ---
 
-## Undergraduate Level Courses
+## Bachelor Level Courses
 
 **2026**
 - Intermediate Macroeconomics, Jönköping University (TA). Main examiner: Benjamin Larin.
@@ -48,7 +45,6 @@ disableAnchoredHeadings: false
 **2023**
 - Intermediate Microeconomics, Jönköping University (TA). Main examiner: Andrea Schneider.
 - Economics for a Sustainable Society, Jönköping University (TA). Main examiner: Anna Nordén.
-- Bachelor thesis co-supervision (8 students), Jönköping University. Main examiner: Orsa Kekezi.
 - Macroeconomic Principles, Jönköping University (TA). Main examiner: Benjamin Larin.
 
 **2022**
@@ -77,3 +73,30 @@ disableAnchoredHeadings: false
 **2017**
 - Macroeconomics I, Universidad Tecnológica de Bolívar (TA). Main examiner: Aarón Espinosa.
 - Macroeconomics II, Universidad Tecnológica de Bolívar (TA). Main examiner: Aarón Espinosa.
+
+---
+
+## Thesis Supervision
+
+**2026**
+- Master thesis co-supervision (8 students), Jönköping University. Main examiner: Orsa Kekezi.
+
+**2025**
+- Master thesis co-supervision (5 students), Jönköping University. Main examiner: Orsa Kekezi.
+
+**2024**
+- Master thesis co-supervision (4 students), Jönköping University. Main examiner: Orsa Kekezi.
+
+**2023**
+- Bachelor thesis co-supervision (8 students), Jönköping University. Main examiner: Orsa Kekezi.
+
+---
+
+## Pedagogical Courses (Certified)
+
+**2025–2026**
+- Academic Teaching and Learning 1 (Conditions and Pedagogical Perspectives), Jönköping International Business School.
+- Academic Teaching and Learning 2 (Student Active Learning), Jönköping International Business School.
+- Academic Teaching and Learning 3 (Broadened Participation), Jönköping International Business School.
+- Academic Teaching and Learning 4 (Online Education), Jönköping International Business School.
+- Academic Teaching and Learning 5 (Examination and Assessment), Jönköping International Business School.
